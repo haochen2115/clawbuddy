@@ -60,16 +60,11 @@ The primary model is only called at three low-frequency points: generating mock 
 ### Installation
 
 ```bash
-npm install -g clawbuddy
-```
-
-Or from source:
-
-```bash
 git clone https://github.com/haochen2115/clawbuddy.git
 cd clawbuddy
 npm install
 npm run build
+npm link  # Makes 'clawbuddy' command available globally
 ```
 
 ### Usage
@@ -381,16 +376,11 @@ Dashboard 通知 →「诗歌创作」已验证，建议切换到 cheap model
 ### 安装
 
 ```bash
-npm install -g clawbuddy
-```
-
-或从源码：
-
-```bash
 git clone https://github.com/haochen2115/clawbuddy.git
 cd clawbuddy
 npm install
 npm run build
+npm link  # 全局注册 clawbuddy 命令
 ```
 
 ### 使用
