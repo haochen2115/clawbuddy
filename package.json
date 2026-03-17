@@ -1,0 +1,27 @@
+{
+  "name": "clawbuddy",
+  "version": "0.1.0",
+  "description": "OpenClaw 的降本 buddy。让你的 AI 助手越用越便宜。",
+  "type": "module",
+  "bin": {
+    "clawbuddy": "./dist/index.js"
+  },
+  "scripts": {
+    "build": "tsdown && node -e \"const f='dist/index.js';const c=require('fs').readFileSync(f,'utf8');if(!c.startsWith('#!'))require('fs').writeFileSync(f,'#!/usr/bin/env node\\n'+c)\" && chmod +x dist/index.js",
+    "dev": "tsx src/index.ts",
+    "start": "node dist/index.js"
+  },
+  "dependencies": {
+    "hono": "^4.7.0",
+    "@hono/node-server": "^1.14.0",
+    "better-sqlite3": "^11.8.0",
+    "commander": "^13.1.0"
+  },
+  "devDependencies": {
+    "@types/better-sqlite3": "^7.6.13",
+    "@types/node": "^22.13.0",
+    "tsdown": "^0.11.0",
+    "tsx": "^4.19.0",
+    "typescript": "^5.7.0"
+  }
+}
