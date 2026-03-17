@@ -66,7 +66,7 @@ npm install -g clawbuddy
 Or from source:
 
 ```bash
-git clone https://github.com/nicepkg/clawbuddy.git
+git clone https://github.com/haochen2115/clawbuddy.git
 cd clawbuddy
 npm install
 npm run build
@@ -387,7 +387,7 @@ npm install -g clawbuddy
 或从源码：
 
 ```bash
-git clone https://github.com/nicepkg/clawbuddy.git
+git clone https://github.com/haochen2115/clawbuddy.git
 cd clawbuddy
 npm install
 npm run build
